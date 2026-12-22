@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 205" fill="none" stroke="#211638" stroke-linecap="round" stroke-linejoin="round" stroke-width="6">
+  <g transform="rotate(-13 146 107)">
+    <path fill="#16999c" d="M61 105Q61 43 142 41Q220 41 223 105Q228 169 145 174L96 195L103 166Q62 153 61 105Z"/>
+    <path fill="#56f2cf" d="M60 96Q60 32 142 32Q218 32 223 94Q228 159 145 164L94 186L102 156Q60 142 60 96Z"/>
+    <path d="M78 76Q85 58 109 52" stroke="#c6fff0" stroke-width="7"/>
+    <g fill="white">
+      <ellipse cx="123" cy="83" rx="17" ry="24"/><ellipse cx="164" cy="81" rx="17" ry="24"/>
+    </g>
+    <g fill="#211638" stroke="none">
+      <ellipse cx="129" cy="88" rx="9" ry="14"/><ellipse cx="170" cy="86" rx="9" ry="14"/>
+    </g>
+    <path fill="#211638" d="M111 115Q144 125 186 107Q174 151 142 145Q122 143 111 115Z"/>
+    <path fill="#ff658e" stroke="none" d="M130 134Q145 123 162 135Q146 149 130 134"/>
+    <path stroke="#159e9a" stroke-width="5" d="M91 105l-4 7m14-7-4 7m99-15-3 6m12-7-3 6"/>
+  </g>
+  <g transform="rotate(12 274 116)">
+    <path fill="#ce3976" d="M204 101Q204 54 247 54H305Q349 54 349 96V129Q349 162 323 167L335 197L282 171H246Q204 171 204 129Z"/>
+    <path fill="#ff78a6" d="M204 91Q204 44 247 44H305Q349 44 349 86V119Q349 152 323 157L335 187L282 161H246Q204 161 204 119Z"/>
+    <path d="M222 77Q226 60 248 60" stroke="#ffd2e2" stroke-width="7"/>
+    <ellipse cx="251" cy="92" rx="16" ry="23" fill="white"/>
+    <ellipse cx="246" cy="97" rx="9" ry="14" stroke="none" fill="#211638"/>
+    <path d="M286 96q10-19 24-6m-57 35q25 20 46-10" stroke-width="8"/>
+    <path stroke="#de3474" stroke-width="5" d="M226 113l-3 6m12-5-3 6m83-18-4 7m14-8-4 7"/>
+  </g>
+  <path d="M195 45L187 13m24 27 7-28m7 33 16-14M47 113l-25-8m26 27-18 5m340-49 19-19m-13 35 27-7" stroke="#fff5dc" stroke-width="8"/>
+  <path fill="#ffdc42" d="M50 18q2 24 24 27Q53 48 48 70q-3-21-24-25Q46 40 50 18Z M370 132q2 18 20 22-17 2-21 20-2-17-19-21 17-3 20-21Z" stroke-width="4"/>
+  <path fill="#ffda40" d="M313 4l-27 22 15 4-6 19 31-26-15-3Z" stroke-width="5"/>
+</svg>

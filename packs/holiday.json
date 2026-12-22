@@ -1,0 +1,143 @@
+{
+  "name": "Holiday Party Sample Pack",
+  "modes": {
+    "ali": {
+      "enabled": true,
+      "write": 60,
+      "vote": 45,
+      "first": 200,
+      "second": 100
+    },
+    "bluff": {
+      "enabled": true,
+      "write": 60,
+      "vote": 45,
+      "correct": 200,
+      "fooled": 100
+    },
+    "who": {
+      "enabled": true,
+      "write": 60,
+      "vote": 35,
+      "correct": 100
+    },
+    "bee": {
+      "enabled": true,
+      "write": 30,
+      "correct": 200
+    }
+  },
+  "rounds": [
+    {
+      "mode": "ali",
+      "prompt": "The worst thing to unwrap in front of your entire family on holiday morning"
+    },
+    {
+      "mode": "ali",
+      "prompt": "A rejected slogan for a family group chat"
+    },
+    {
+      "mode": "ali",
+      "prompt": "What the family dog is actually thinking during holiday dinner"
+    },
+    {
+      "mode": "ali",
+      "prompt": "The real reason someone in this room showed up 45 minutes late"
+    },
+    {
+      "mode": "ali",
+      "prompt": "A suspiciously specific New Year's resolution nobody will keep past January 3"
+    },
+    {
+      "mode": "bluff",
+      "prompt": "In Japan, millions of families traditionally order dinner from which fast-food chain on Christmas Eve?",
+      "truth": "KFC",
+      "aliases": [
+        "Kentucky Fried Chicken",
+        "K.F.C."
+      ]
+    },
+    {
+      "mode": "bluff",
+      "prompt": "In 1965, astronauts aboard Gemini 6A played which holiday song in space using a smuggled harmonica and bells?",
+      "truth": "Jingle Bells",
+      "aliases": [
+        "Jingle Bell"
+      ]
+    },
+    {
+      "mode": "bluff",
+      "prompt": "What unusual good-luck ornament is traditionally hidden on a Christmas tree for kids to find first?",
+      "truth": "A pickle",
+      "aliases": [
+        "pickle",
+        "glass pickle",
+        "Christmas pickle",
+        "pickle ornament"
+      ]
+    },
+    {
+      "mode": "bluff",
+      "prompt": "In Venezuela's capital Caracas, how do many residents traditionally travel to early-morning holiday mass?",
+      "truth": "On roller skates",
+      "aliases": [
+        "roller skates",
+        "roller skating",
+        "by roller skates",
+        "skates"
+      ]
+    },
+    {
+      "mode": "bluff",
+      "prompt": "Before electric lights, what did people in 17th-century Germany use to attach candles to Christmas tree branches?",
+      "truth": "Melted wax",
+      "aliases": [
+        "wax",
+        "candle wax",
+        "hot wax"
+      ]
+    },
+    {
+      "mode": "who",
+      "prompt": "What is the most chaotic gift you have ever given or received?"
+    },
+    {
+      "mode": "who",
+      "prompt": "What is a tiny hill you will absolutely die on during family dinner?"
+    },
+    {
+      "mode": "who",
+      "prompt": "What is the funniest thing you believed for way too long as a kid?"
+    },
+    {
+      "mode": "who",
+      "prompt": "What is an impulse purchase you still defend with zero regrets?"
+    },
+    {
+      "mode": "bee",
+      "prompt": "A skillful or careful movement or clever trick.",
+      "word": "Maneuver"
+    },
+    {
+      "mode": "bee",
+      "prompt": "A dark outline or shape of someone or something seen against a lighter background.",
+      "word": "Silhouette"
+    },
+    {
+      "mode": "bee",
+      "prompt": "A decorative garden flower with many bright petals, often called a mum.",
+      "word": "Chrysanthemum"
+    },
+    {
+      "mode": "bee",
+      "prompt": "A word that imitates the natural sound of the thing it describes, like buzz or splash.",
+      "word": "Onomatopoeia"
+    },
+    {
+      "mode": "bee",
+      "prompt": "A figure of speech in which a part is made to represent the whole, like calling a car wheels.",
+      "word": "Synecdoche",
+      "pronunciation": "sih-nek-duh-kee"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "aliplash",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js",
+    "test:layouts": "node --test test/layouts.js"
+  },
+  "dependencies": {
+    "@fontsource/lilita-one": "^5.2.5",
+    "@fontsource-variable/nunito-sans": "^5.2.5",
+    "express": "^5.1.0",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.55.0",
+    "socket.io-client": "^4.8.1"
+  }
+}
